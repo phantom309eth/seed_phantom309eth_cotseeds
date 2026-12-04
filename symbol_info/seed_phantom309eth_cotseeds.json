@@ -1,0 +1,14 @@
+{
+    "symbol": [
+        "COTCORN",
+        "COTSOY",
+        "COTWHEAT"
+    ],
+    "pricescale": 10000,
+    "currency": "",
+    "description": [
+        "COT corn net non-commercial % of OI (weekly, CFTC)",
+        "COT soybeans net non-commercial % of OI (weekly, CFTC)",
+        "COT wheat net non-commercial % of OI (weekly, CFTC)"
+    ]
+}
